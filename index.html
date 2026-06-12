@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ruchit Bhosle | DevOps Engineer</title>
+    <meta name="description"
+        content="Portfolio of Ruchit Bhosle, Cloud & DevOps Engineer specializing in AWS, Linux, Docker, and system troubleshooting.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Phosphor Icons (Feather alternative, great for tech) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- Abstract Background -->
+    <div class="bg-abstract"></div>
+
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <span class="logo-bracket">[</span>R<span class="logo-bracket">]</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">~/about</a></li>
+                <li><a href="#experience" class="nav-link">~/experience</a></li>
+                <li><a href="#projects" class="nav-link">~/projects</a></li>
+                <li><a href="#skills" class="nav-link">~/skills</a></li>
+                <li><a href="#contact" class="nav-link">~/contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-content">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <div class="terminal-buttons">
+                            <span class="close"></span>
+                            <span class="minimize"></span>
+                            <span class="maximize"></span>
+                        </div>
+                        <div class="terminal-title">ruchit@devops:~</div>
+                    </div>
+                    <div class="terminal-body">
+                        <p class="command"><span class="prompt">ruchit@devops:~$</span> whoami</p>
+                        <p class="output highlight">Ruchit Bhosle</p>
+
+                        <p class="command"><span class="prompt">ruchit@devops:~$</span> cat description.txt</p>
+                        <p class="output type-effect" id="hero-type"></p>
+
+                        <div class="terminal-actions">
+                            <a href="#contact" class="btn btn-primary">
+                                <i class="ph ph-terminal-window"></i> ./initiate_contact.sh
+                            </a>
+                            <a href="#projects" class="btn btn-outline">
+                                <i class="ph ph-code"></i> ls -l projects/
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">01.</span> About Me</h2>
+                <div class="about-card glass-panel">
+                    <div class="about-icon">
+                        <i class="ph ph-cpu"></i>
+                    </div>
+                    <div class="about-text">
+                        <p>
+                            I am an IT and Cloud Technology fresher with hands-on experience in <strong>system
+                                troubleshooting, Linux-based environments, and supporting production
+                                applications</strong>.
+                        </p>
+                        <p>
+                            I have a strong ability to diagnose technical issues, coordinate with teams, and quickly
+                            learn new technologies. My passion lies in building resilient, scalable systems and
+                            streamlining development workflows.
+                        </p>
+                        <div class="quick-facts">
+                            <div class="fact">
+                                <i class="ph ph-map-pin"></i> Thane, Maharashtra
+                            </div>
+                            <div class="fact">
+                                <i class="ph ph-graduation-cap"></i> B.Tech in Cloud Tech & InfoSec
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">02.</span> Experience</h2>
+                <div class="timeline">
+                    <!-- Cloud Dev Intern -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <div class="job-header">
+                                <div>
+                                    <h3 class="job-title">Cloud Developer Intern</h3>
+                                    <h4 class="company">Celeris Ventures LLP</h4>
+                                </div>
+                                <div class="job-date">Dec 2025 – Jan 2026</div>
+                            </div>
+                            <ul class="job-description">
+                                <li>Deployed and managed a containerized, multi-service web application using Docker and
+                                    Docker Compose on AWS EC2.</li>
+                                <li>Performed application-level and system-level troubleshooting to identify and resolve
+                                    connectivity and service issues.</li>
+                                <li>Configured and monitored Nginx web server for application routing and availability.
+                                </li>
+                                <li>Configured AWS Application Load Balancer (ALB) to distribute traffic across
+                                    containerized services.</li>
+                                <li>Coordinated testing activities and verified system behavior during simulated
+                                    failures.</li>
+                                <li>Followed cloud security best practices, including private database access, IAM role
+                                    usage, and environment isolation.</li>
+                            </ul>
+                            <div class="tech-stack-mini">
+                                <span>Docker</span><span>AWS EC2</span><span>Nginx</span><span>AWS
+                                    ALB</span><span>IAM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web Dev Intern -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <div class="job-header">
+                                <div>
+                                    <h3 class="job-title">Web Developer Intern</h3>
+                                    <h4 class="company">NT-Works</h4>
+                                </div>
+                                <div class="job-date">Mar 2025 – May 2025</div>
+                            </div>
+                            <ul class="job-description">
+                                <li>Assisted in designing and developing the company website using HTML5, CSS3,
+                                    TailwindCSS, and JavaScript.</li>
+                                <li>Integrated WhatsApp and email functionality to enable seamless user communication.
+                                </li>
+                                <li>Developed responsive UI components ensuring compatibility across devices.</li>
+                                <li>Gained practical experience in front-end development and real-world project
+                                    deployment.</li>
+                            </ul>
+                            <div class="tech-stack-mini">
+                                <span>HTML/CSS</span><span>JavaScript</span><span>Tailwind</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">03.</span> Projects</h2>
+                <div class="projects-grid">
+                    <!-- Tourism System -->
+                    <div class="project-card glass-panel">
+                        <div class="project-top">
+                            <div class="folder-icon">
+                                <i class="ph ph-folder-open"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ruchitb19/TravelOps-Platform" aria-label="GitHub Link"><i
+                                        class="ph ph-github-logo"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">TravelOps Platform</h3>
+                        <p class="project-desc">
+                            Designed a cloud-based tourism platform for booking travel guides and vehicle rentals.
+                            Implemented real-time inquiries using AWS Lambda and Amazon SES for automated email
+                            responses.
+                        </p>
+                        <ul class="project-tech">
+                            <li>AWS Lambda</li>
+                            <li>Amazon SES</li>
+                            <li>DynamoDB</li>
+                        </ul>
+                    </div>
+
+                    <!-- AWS Cost Monitoring Dashboard  -->
+                    <div class="project-card glass-panel">
+                        <div class="project-top">
+                            <div class="folder-icon">
+                                <i class="ph ph-folder-open"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/ruchitb19/AWS-Cost-Monitor" aria-label="GitHub Link"><i
+                                        class="ph ph-github-logo"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">AWS Cost Monitoring System</h3>
+                        <p class="project-desc">
+                            Designed a serverless cost monitoring solution that automates daily AWS cost analysis,
+                            detects spending anomalies, and visualizes usage trends through interactive dashboards.
+                        </p>
+                        <ul class="project-tech">
+                            <li>AWS Lambda</li>
+                            <li>DynamoDB</li>
+                            <li>Cost Explorer API</li>
+
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Publication -->
+        <section id="publications" class="publications section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">04.</span> Publications</h2>
+                <div class="projects-grid">
+                    <div class="project-card glass-panel publication-card">
+                        <div class="project-top">
+                            <div class="folder-icon">
+                                <i class="ph ph-article"></i>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://doi.org/10.36948/ijfmr.2025.v07i02.41885" target="_blank"
+                                    aria-label="DOI Link"><i class="ph ph-arrow-square-out"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Research Publication</h3>
+                        <p class="project-desc">
+                            "A Cloud Based Tourism Management System for Guide Booking and Vehicle Rentals"
+                        </p>
+                        <p class="pub-date">Published: 2025-04-18</p>
+                        <a href="https://doi.org/10.36948/ijfmr.2025.v07i02.41885" class="doi-link" target="_blank">DOI:
+                            10.36948/ijfmr.2025.v07i02.41885</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">05.</span> Core Skills</h2>
+                <div class="skills-container">
+
+                    <div class="skill-category glass-panel">
+                        <h3><i class="ph ph-cloud"></i> Cloud Technologies</h3>
+                        <div class="tags">
+                            <span class="tag">AWS EC2</span>
+                            <span class="tag">AWS ALB</span>
+                            <span class="tag">Lambda</span>
+                            <span class="tag">S3</span>
+                            <span class="tag">SES</span>
+                            <span class="tag">DynamoDB</span>
+                            <span class="tag">IAM</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-panel">
+                        <h3><i class="ph ph-box-cubic"></i> Containers & Systems</h3>
+                        <div class="tags">
+                            <span class="tag">Docker</span>
+                            <span class="tag">Docker Compose</span>
+                            <span class="tag">System Troubleshooting</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">Networking</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-category glass-panel">
+                        <h3><i class="ph ph-code"></i> Programming & Tools</h3>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Git</span>
+                            <span class="tag">GitHub</span>
+                            <span class="tag">MongoDB</span>
+                            <span class="tag">Nginx</span>
+                            <span class="tag">VS Code</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education section">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">06.</span> Education</h2>
+                <div class="edu-card glass-panel">
+                    <div class="edu-icon">
+                        <i class="ph ph-student"></i>
+                    </div>
+                    <div class="edu-info">
+                        <h3>Bachelor of Technology</h3>
+                        <h4>Cloud Technology and Information Security</h4>
+                        <p class="university">Ajeenkya DY Patil University, Pune</p>
+                        <p class="duration">2021 — 2025</p>
+                    </div>
+                </div>
+
+                <div class="edu-card glass-panel">
+                    <div class="edu-icon">
+                        <i class="ph ph-book-open"></i>
+                    </div>
+                    <div class="edu-info">
+                        <h3>Higher Secondary Education (12th)</h3>
+                        <h4>Computer Science</h4>
+                        <p class="university">PACE Junior Science College, Thane</p>
+                        <p class="duration">2019 — 2021</p>
+                    </div>
+                </div>
+
+                <div class="edu-card glass-panel">
+                    <div class="edu-icon">
+                        <i class="ph ph-book-open"></i>
+                    </div>
+                    <div class="edu-info">
+                        <h3>Secondary School Education (10th)</h3>
+                        <h4></h4>
+                        <p class="university">ST. Xavier's English High School & Junior College, Manpada, Thane</p>
+                        <p class="duration">2018 — 2019</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="contact-content text-center">
+                    <h2 class="section-title contact-title">07. What's Next?</h2>
+                    <h3 class="big-heading">Get In Touch</h3>
+                    <p class="contact-desc">
+                        Whether you have a question, a project idea, or just want to say hi, my inbox is always open. I
+                        am currently looking for full-time opportunities!
+                    </p>
+                    <div class="contact-actions">
+                        <a href="mailto:ruchitbhosle@gmail.com" class="btn btn-primary big-btn">
+                            <i class="ph ph-envelope-simple"></i> ruchitbhosle@gmail.com
+                        </a>
+                        <a href="https://linkedin.com/in/ruchitbhosle" target="_blank" class="btn btn-outline big-btn">
+                            <i class="ph ph-linkedin-logo"></i> LinkedIn Profile
+                        </a>
+                        <a href="https://github.com/ruchitb19" target="_blank" class="btn btn-outline big-btn">
+                            <i class="ph ph-github-logo"></i> GitHub Profile
+                        </a>
+                    </div>
+                    <!-- <p class="phone-info">
+                        <i class="ph ph-phone"></i> +91 7045560589
+                    </p> -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Designed & Built by Ruchit Bhosle</p>
+            <p class="sys-msg">Sys.Status: <span class="status-online">Online</span></p>
+        </div>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

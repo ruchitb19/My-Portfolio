@@ -1,0 +1,6 @@
+# Terraform folder
+terraform/
+
+# SSH private and public keys
+portfolio-key
+portfolio-key.pub
